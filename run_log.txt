@@ -1,0 +1,14 @@
+PASS: G*H^T=0; all 16 messages x 7 single-bit errors; QPSK padding; BMP lossless round trip.
+Uncoded         BER=0.078274  PSNR=15.62 dB  syndrome flags=0
+Hamming (7,4)   BER=0.043050  PSNR=17.86 dB  syndrome flags=8001
+Uncoded         BER=0.078274  PSNR=15.62 dB  syndrome flags=0
+Hamming (7,4)   BER=0.118910  PSNR=13.28 dB  syndrome flags=11861
+Uncoded         BER=0.012980  PSNR=24.02 dB  syndrome flags=0
+Hamming (7,4)   BER=0.001438  PSNR=32.43 dB  syndrome flags=1531
+Uncoded         BER=0.012980  PSNR=24.02 dB  syndrome flags=0
+Hamming (7,4)   BER=0.016005  PSNR=22.55 dB  syndrome flags=5129
+Uncoded         BER=0.000190  PSNR=38.74 dB  syndrome flags=0
+Hamming (7,4)   BER=0.000000  PSNR=inf dB  syndrome flags=29
+Uncoded         BER=0.000190  PSNR=38.74 dB  syndrome flags=0
+Hamming (7,4)   BER=0.000203  PSNR=50.33 dB  syndrome flags=458
+Experiment finished: results (local path redacted for public repository)

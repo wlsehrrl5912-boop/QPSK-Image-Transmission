@@ -1,0 +1,8 @@
+PASS: lossless BMP round-trip / BER 0 (uncoded and coded)
+PASS: all 112 single-bit errors corrected
+PASS: max absolute theoretical BER error 0.000305511 <= 0.001
+PASS: 4 dB image BER reduction 88.92% >= 50%
+PASS: 4 dB image PSNR gain 8.41 dB >= 3 dB
+PASS: code rate 4/7, transmitted bit ratio 7/4 = 1.75
+PASS: BER curve and two 4 dB image comparisons generated
+Optional GUI: existing local demonstration, not personally verified in Colab.
